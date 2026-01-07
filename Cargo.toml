@@ -30,7 +30,7 @@ default-features = false
 features = [ "wgsl",]
 
 [dependencies.lru]
-version = "0.16.1"
+version = "0.16.3"
 default-features = false
 
 [dev-dependencies.wgpu]
